@@ -19,6 +19,8 @@ dependencies:
 
 
   flutter_bloc: ^9.1.1
+  equatable: any
+  dio: 
 
 dev_dependencies:
   flutter_test:

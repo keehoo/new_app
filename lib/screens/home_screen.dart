@@ -1,5 +1,6 @@
-
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:new_app/screens/home_screen_cubit.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -7,8 +8,14 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Placeholder(),
+      body: BlocBuilder<HomeScreenCubit, HomeScreenState>(
+        builder: (context, state) {
+
+          print(state.coinData);
+
+          return Placeholder();
+        },
+      ),
     );
   }
-
 }

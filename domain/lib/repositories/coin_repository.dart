@@ -1,5 +1,7 @@
+import 'package:domain/model/data_model.dart';
+
 abstract class CoinRepository {
 
-  Future<dynamic> fetchCoins();
+  Future<List<CoinData>> fetchCoins();
 
 }
